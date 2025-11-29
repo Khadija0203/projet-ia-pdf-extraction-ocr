@@ -1,0 +1,21 @@
+# Prétraitement d'images
+opencv-python>=4.8.0
+PyMuPDF>=1.23.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# OCR - Extraction de dimensions
+pytesseract>=0.3.10
+
+# OCR - Extraction de texte général
+paddleocr>=2.7.0
+paddlepaddle>=2.5.0
+
+# Traitement de données
+regex>=2023.0.0
+
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+openpyxl>=3.0.0 

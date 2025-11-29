@@ -1,0 +1,42 @@
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environnements virtuels
+venv/
+env/
+ENV/
+
+# Dossiers de sortie
+output/
+output_A/
+api_uploads/
+api_results/
+temp_uploads/
+zones/
+temp_pages/
+
+# Fichiers de données
+*.pdf
+*.xlsx
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Exceptions - Garder les configs
+!agents/config.json
+!data/hachure/annotations.json
